@@ -71,6 +71,7 @@ The account request goes in first, because activation can take up to two busines
 - [ ] **Write down what we did**: counts and settings here, logins in a password manager.
 - [ ] Announce the move to the list.
 - [ ] Put an Action Network signup form on the website, and check new signups get the welcome email.
+- [ ] **Finish the handbook's Phase 1 sections** in the [MGP Action Network handbook](https://claude.ai/artifact/54JCuwrDgzxFgWBfFrmfDz): admins and access, sending an email, domain and deliverability, the list, and backups. Fill in every TBD before cutover.
 
 ## Phase 2a: prove it works (to 1/25)
 
@@ -79,6 +80,8 @@ The account request goes in first, because activation can take up to two busines
 - Run one simple action, such as a survey.
 - Set up basic tags.
 - Start a monthly backup export.
+
+**Handbook adds:** send rhythm, running a simple action, and basic tags.
 
 ## Phase 2b: build the habit (to end of March)
 
@@ -91,6 +94,8 @@ The account request goes in first, because activation can take up to two busines
 - Train a second person, so the program doesn't depend on one volunteer.
 - Review what is working.
 
+**Handbook adds:** email calendar and roles, segmenting with tags and reports, events and other actions, joint actions, and tracking numbers.
+
 ## Phase 2c: expand (by summer assembly)
 
 - Aim the assembly at a goal, such as RSVPs, signups or volunteers.
@@ -98,6 +103,8 @@ The account request goes in first, because activation can take up to two busines
 - Bring in more local parties and candidates.
 - Review what worked.
 - Decide whether to add fundraising or texting, with costs.
+
+**Handbook adds:** onboarding locals and candidates, fundraising and texting if adopted, and handing over roles.
 
 ## Open questions
 
