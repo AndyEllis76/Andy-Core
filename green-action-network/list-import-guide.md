@@ -21,6 +21,19 @@ A list qualifies only when each person on it agreed to hear from MGP, or agreed 
 
 Skip any address whose last sign of consent is older than about three years, even on a list that qualifies.
 
+## MGP's first four lists
+
+MGP will import these four, in this order, from easiest to clear to hardest. Old MGP lists means ones outside the Mailchimp list, which moves in Phase 1.
+
+| List | What to check | First step | Owner |
+| --- | --- | --- | --- |
+| 1. Old MGP lists (past spreadsheets, sign-in sheets, earlier email tools) | MGP collected them itself, so only age matters: drop anyone last active more than about three years ago, and anyone who unsubscribed in Mailchimp | Gather the files in one place and note where and when each was collected | Open |
+| 2. County locals' lists | The local's written OK, and that its signup named the Green Party | Email each local chair asking to share, with the welcome email draft attached | Open |
+| 3. GPUS lists (Maryland contacts) | What GPUS signups promised, and whether GPUS shares contacts with state parties | Ask GPUS in writing for Maryland contacts and the signup wording | Open |
+| 4. Candidate lists | Both treasurers agree on a value and how it is reported, since a free list is an in-kind contribution in Maryland | Ask MGP's treasurer to set the approach, then ask each candidate's treasurer | Open |
+
+Each list gets its own row in the permission log before it is uploaded.
+
 ## Campaign finance check
 
 In Maryland, a political committee that accepts a mailing or email list without paying fair market value has received an in-kind contribution ([COMAR 33.13.19.03](https://d1tvxue8o4w0fl.cloudfront.net/regulation/maryland-administrative-code/title-33-state-board-of-elections/subtitle-13-campaign-financing/chapter-331319-expenditures-and-disbursements/section-33131903-mailing-list)). Fair market value is what list brokers charge at the time.
@@ -83,7 +96,7 @@ A draft to adapt for each list. Fill in the brackets from the permission log.
 
 ## Open questions
 
-- [ ] Which specific lists does MGP want to ask for first? Candidates so far: locals, event sign-ins, Green candidates' 2026 campaigns, GPUS.
+- [ ] Who owns each of the four first lists?
 - [ ] Who keeps the permission log, and where (a shared sheet MGP officers can see)?
 - [ ] Has MGP's treasurer agreed on how to value and report a candidate committee's list?
 - [ ] Which allies would co-sponsor an action instead of sharing a list?
