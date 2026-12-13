@@ -77,7 +77,7 @@ The account request goes in first, because activation can take up to two busines
 
 - Pick a send rhythm, such as twice a month.
 - Watch bounces and spam complaints in the first few sends.
-- Run a short member survey as the first action. Ask which 2027 session issues members would write to legislators about, and tag answers by interest.
+- Run a short member survey as the first action: three to five questions, with topics open to suggestions from the membership committee. One question could ask which 2027 session issues members would write about.
 - Set up basic tags.
 - Start a monthly backup export.
 
