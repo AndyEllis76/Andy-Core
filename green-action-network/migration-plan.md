@@ -21,7 +21,7 @@ Each phase has a deadline and a clear test for when it's done.
 | --- | --- | --- | --- |
 | 1. Mechanical move | Sun 12/28 | Everything in Mailchimp is in Action Network, nothing lost | First real email goes out from Action Network |
 | 2a. Prove it works | Sun 1/25 | Regular sends work, signups flow in | Opens and clicks match or beat Mailchimp; website signups land in Action Network |
-| 2b. Build the habit | End of March | A steady rhythm the team can keep up | Send schedule kept for 8 weeks; at least 2 actions run |
+| 2b. Build the habit | End of March | A steady rhythm the team can keep up | Send schedule kept for 8 weeks; a survey, a letter campaign and events run |
 | 2c. Expand | Summer assembly | Grow the list, bring others in | Locals and candidates using shared actions; decision made on fundraising and texting |
 
 ## Phase 1: mechanical move (by 12/28)
@@ -77,7 +77,7 @@ The account request goes in first, because activation can take up to two busines
 
 - Pick a send rhythm, such as twice a month.
 - Watch bounces and spam complaints in the first few sends.
-- Run one simple action, such as a survey.
+- Run a short member survey as the first action. Ask which 2027 session issues members would write to legislators about, and tag answers by interest.
 - Set up basic tags.
 - Start a monthly backup export.
 
@@ -86,7 +86,9 @@ The account request goes in first, because activation can take up to two busines
 ## Phase 2b: build the habit (to end of March)
 
 - Segment the list with tags, such as interest and region.
-- Run an event or petition action, and at least two actions in all, with results reported to the committee.
+- Run at least one letter campaign to state legislators, timed to a committee hearing during the 2027 session (1/13 to mid-April), and some events, such as a member call, with RSVPs. Report results to the committee.
+- Name a bill watcher who flags hearing dates a week ahead, so letters land before votes.
+- Keep letters editable and prompt signers to add a personal sentence, since offices discount identical form letters.
 - Do one joint action with a candidate or local party.
 - Keep to the send rhythm, with a short monthly calendar and a named writer and sender for each send.
 - Use a reusable template and a checklist for each send.
@@ -100,7 +102,7 @@ The account request goes in first, because activation can take up to two busines
 
 - Aim the assembly at a goal, such as RSVPs, signups or volunteers.
 - Grow the list through events, tabling and shared actions.
-- Bring in more local parties and candidates.
+- Bring in more local parties and candidates, for example locals running letter campaigns to their county councils with custom targets.
 - Review what worked.
 - Decide whether to add fundraising or texting, with costs.
 
@@ -130,6 +132,7 @@ Decisions made on 12/13:
 - The plan lives in this doc for comments, with a copy in the Andy-Core repo.
 - Phase 1 is split into weekly steps ending with a cutover by 12/28.
 - Unsubscribed and bounced Mailchimp contacts are imported as unsubscribed, so they are never emailed again.
+- Actions use surveys, letter campaigns and events, not petitions. Petitions bring in few new signups and can look like data harvesting; letters from constituents to their own legislators carry more weight.
 
 The phase steps also draw on the [MGP Action Network Roadmap](https://claude.ai/artifact/GKLcguo2FSKDPiQrqbyyp6) whiteboard (12/6), which has the same phases drawn on a timeline.
 
