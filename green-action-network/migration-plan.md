@@ -67,24 +67,32 @@ The limits from the notes still apply. The tool is only as good as our plan and 
 
 ## Phase 2a: prove it works (to 1/25)
 
-- Send on a fixed schedule (for example, every other week) and compare opens and clicks with the Mailchimp baseline.
+- Announce the move to the list.
+- Put an Action Network signup form on the website, and check new signups get the welcome email.
+- Pick a send rhythm, such as twice a month, and compare opens and clicks with the Mailchimp baseline.
 - Watch bounces and spam complaints in the first few sends.
-- Run one simple action, such as a petition or a survey, to learn the tool.
-- Check that new website signups arrive and get the welcome email.
+- Run one simple action, such as a survey.
+- Set up basic tags.
+- Start a monthly backup export.
 
 ## Phase 2b: build the habit (to end of March)
 
-- A short monthly email calendar and a named writer and sender for each send.
-- A reusable template and a checklist for each send.
-- At least two actions run, with results reported to the committee.
-- Train a second person so the program doesn't depend on one volunteer.
+- Segment the list with tags, such as interest and region.
+- Run an event or petition action, and at least two actions in all, with results reported to the committee.
+- Do one joint action with a candidate or local party.
+- Keep to the send rhythm, with a short monthly calendar and a named writer and sender for each send.
+- Use a reusable template and a checklist for each send.
+- Track a few numbers: list growth and action signups.
+- Train a second person, so the program doesn't depend on one volunteer.
+- Review what is working.
 
 ## Phase 2c: expand (by summer assembly)
 
-- Grow the list: signups at events, tabling, and shared actions.
-- Collaborate: co-sponsored actions with locals, candidates and allied groups.
-- Decide on fundraising and text messaging, with costs.
-- Report results at the summer assembly.
+- Aim the assembly at a goal, such as RSVPs, signups or volunteers.
+- Grow the list through events, tabling and shared actions.
+- Bring in more local parties and candidates.
+- Review what worked.
+- Decide whether to add fundraising or texting, with costs.
 
 ## Open questions
 
@@ -92,3 +100,9 @@ The limits from the notes still apply. The tool is only as good as our plan and 
 - How big is the current subscribed list, and how often do we send? (This sets the monthly cost.)
 - Do any locals or candidates need their own groups? If so, compare the Network plan ($125/month).
 - Does MGP's domain registrar give someone access to add the SPF and DKIM records?
+- When is the summer assembly, and what should it do for the list?
+- What is the first action to run?
+
+## Background
+
+Built from Andy's original notes (notes/mgp-email-setup-notes.md) and the MGP Action Network Roadmap whiteboard (12/6): https://claude.ai/artifact/GKLcguo2FSKDPiQrqbyyp6
