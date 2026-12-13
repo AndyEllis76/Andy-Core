@@ -1,75 +1,80 @@
 # MGP email: Mailchimp to Action Network migration plan
 
-Draft, 2026-12-13. Built from Andy's setup notes. The working copy for comments is the shared doc: https://claude.ai/artifact/JAYkoMezJrnC25KSrnkhyy
+Copy of the shared plan doc as of 2026-12-13 (edit and comment there): https://claude.ai/artifact/JAYkoMezJrnC25KSrnkhyy
 
 ## Why we're moving
 
-Action Network (Movement plan, from $15/month for the first 12,000 emails, then $1.25 per 1,000) gives MGP:
+MGP moves its email from Mailchimp to Action Network by December 28. The [Movement plan](https://actionnetwork.org/get-started/) starts at $15 a month for the first 12,000 emails, then $1.25 per 1,000. It gives MGP:
 
 - Signup capture that feeds one list, with tags and action-based queries
 - Actions (petitions, surveys, events, forms) that give people a way to get involved
 - Shared actions with candidates, locals and allied groups
-- Room to add fundraising and text messaging later (mobile is a paid add-on)
+- Room to add fundraising and text messaging later (texting is a paid add-on)
 
-The limits from the notes still apply. The tool is only as good as our plan and the people running it, it's clunky, and it won't protect us from losing data. This plan is built around those limits: a named owner for every step, a written record of what we did, and a full backup of Mailchimp before anything changes.
+The tool is only as good as our plan and the people running it. It is clunky, and it won't protect us from losing data. So every step has a named owner and a written record, and Mailchimp is fully backed up before anything changes.
 
 ## Phases at a glance
 
+Each phase has a deadline and a clear test for when it's done.
+
 | Phase | Deadline | Goal | Done when |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1. Mechanical move | Sun 12/28 | Everything in Mailchimp is in Action Network, nothing lost | First real email goes out from Action Network |
-| 2a. Prove it works | Sun 1/25 | Regular sends work, signups flow in | Open and click rates match or beat Mailchimp; website signups land in AN |
-| 2b. Build the habit | End of March | A steady rhythm the team can keep up | Fixed send schedule kept for 8 weeks; at least 2 actions run |
+| 2a. Prove it works | Sun 1/25 | Regular sends work, signups flow in | Opens and clicks match or beat Mailchimp; website signups land in Action Network |
+| 2b. Build the habit | End of March | A steady rhythm the team can keep up | Send schedule kept for 8 weeks; at least 2 actions run |
 | 2c. Expand | Summer assembly | Grow the list, bring others in | Locals and candidates using shared actions; decision made on fundraising and texting |
 
 ## Phase 1: mechanical move (by 12/28)
 
+The account request goes in first, because activation can take up to two business days and [uploads only work on a paid plan](https://help.actionnetwork.org/hc/en-us/articles/203112949-How-can-I-access-uploads-to-upload-a-list-of-activists).
+
 ### Week of 12/14: set up and back up
 
-1. **Pick owners.** One admin for the Action Network account, one backup admin. Decide who can send email.
-2. **Open the account.** Request a Movement plan quote at actionnetwork.org/partnerships. Activation can take up to two business days, so do this first. Uploads only work on a paid plan.
-3. **Back up Mailchimp in full.** Audience > All contacts > Export Audience. The export is a zip with separate files for subscribed, unsubscribed and cleaned (bounced) contacts. Also save:
-   - the list of tags and groups, and what each one means
-   - merge fields (custom fields) in use
-   - the last 6 to 12 months of campaign reports (opens, clicks), as a baseline for Phase 2
-   - copies of the email template and any automations (such as a welcome email)
-   Store the backup somewhere the whole team can find it, with a date in the name.
-4. **Basic setup in Action Network.**
-   - Group name, logo, colors, sender name and reply-to address
-   - Mailing address in the footer (required by CAN-SPAM)
-   - Authenticate the sending domain (SPF and DKIM records on MGP's domain) so mail doesn't land in spam
-   - Admin permissions, including "Advanced Upload" for the person doing the import
-   - An email template that matches current MGP branding
+- [ ] **Pick owners.** One admin for the Action Network account, and one backup admin with full permissions, including Settings. Each person signs up with their own account and turns on 2-factor authentication. Decide who can send email.
+- [ ] **Open the account.** Request a Movement plan quote at [actionnetwork.org/partnerships](https://www.actionnetwork.org/partnerships).
+- [ ] **Turn on partner tools.** Once the account is active, email partners@actionnetwork.org with the group's manage page link so uploads and other partner features are switched on.
+- [ ] **Back up Mailchimp in full.** Audience > All contacts > Export Audience gives a zip with separate files for subscribed, unsubscribed and cleaned (bounced) contacts. Also save:
+  - the list of tags and groups, and what each one means
+  - merge fields (custom fields) in use
+  - the last 6 to 12 months of campaign reports, as a baseline for Phase 2
+  - copies of the email template and any automations, such as a welcome email
+- [ ] **Basic setup in Action Network.**
+  - Group name, logo, colors, sender name, and a reply-to address on MGP's own domain (not Gmail), added under Email Settings. Remove the "via ActionNetwork.org" from-suffix, and keep wrapper images 400px wide or less
+  - Mailing address in the footer (required by CAN-SPAM)
+  - Authenticate the sending domain with SPF, DKIM and a basic DMARC record on MGP's domain, so mail doesn't land in spam. Email support@actionnetwork.org with the reply-to address, add the DNS records they send back, then email them again to verify. Start early: it's a round trip with their support team, and Gmail and Yahoo require all three
+  - Admin permissions: Advanced Upload for whoever does the import, and only what each role needs for everyone else. Require 2-factor authentication for all admins in Settings
+  - An email template that matches current MGP branding
+  - Group settings: turn on automatic merging when an activist changes email, and add a line about how MGP uses the data, linking its privacy policy, to signup forms
 
 ### Week of 12/21: map, import, test
 
-5. **Map lists and tags.** Fill in a table like this before uploading:
+- [ ] **Map lists and tags** using the table below before uploading.
+- [ ] **Prepare the CSV.** One unique email per row; split first and last name; spell states out in full (Maryland, not MD); use two-letter country codes (US). Decide whether to leave out contacts with no opens in the last 12 months, since Action Network advises not mailing long-inactive people.
+- [ ] **Import.** Upload subscribed contacts first, adding tags during upload. Then upload unsubscribed and cleaned contacts as unsubscribes. Name each upload clearly, since the name shows in every record's history. Leave the "BE CAREFUL" boxes unticked unless you mean them, so nobody who opted out is resubscribed. Only people who opted in may be uploaded, and we should be able to show how each Mailchimp segment opted in.
+- [ ] **Check the counts.** The subscribed count should match Mailchimp, give or take duplicates. Spot-check 10 records for tags and fields, and write the numbers down.
+- [ ] **Replace signup points.** Swap Mailchimp forms on the website, social bios and link pages for an Action Network form. Test a signup end to end.
+- [ ] **Rebuild the welcome email** as an Action Network ladder, set up after the import so existing subscribers don't get it.
+- [ ] **Test send** to the team, on several email apps and phones. Check links, unsubscribe and footer.
 
-   | Mailchimp | Action Network |
-   |---|---|
-   | Subscribed contacts | Upload as subscribed |
-   | Unsubscribed contacts | Upload with "unsubscribe activists who match" checked, so they're never emailed |
-   | Cleaned (bounced) contacts | Upload as unsubscribed, or leave out |
-   | Each tag or group | An AN tag, kept or renamed (drop ones nobody uses) |
-   | Merge fields (county, phone, etc.) | AN core fields or custom fields |
-
-6. **Import.** Upload subscribed contacts first, adding tags during upload. Then upload unsubscribed and cleaned contacts as unsubscribes. Only people who opted in may be uploaded.
-7. **Check the counts.** Subscribed count in AN should match Mailchimp's, give or take duplicates. Spot-check 10 records for tags and fields. Write down the numbers.
-8. **Replace signup points.** Swap Mailchimp signup forms on the website and anywhere else (social bios, link pages) for an Action Network form. Test a signup end to end.
-9. **Rebuild the welcome email** as an Action Network autoresponse or ladder.
-10. **Test send** to the team, on several email apps and phones. Check links, unsubscribe and footer.
+| Mailchimp | Action Network |
+| --- | --- |
+| Subscribed contacts | Upload as subscribed |
+| Unsubscribed contacts | Upload with "unsubscribe activists who match" checked ([how](https://help.actionnetwork.org/hc/en-us/articles/203113019-Unsubscribing-resubscribing-and-deleting-activists-via-upload)) |
+| Cleaned (bounced) contacts | Upload as unsubscribed, or leave out |
+| Each tag or group | An Action Network tag, kept or renamed; drop ones nobody uses |
+| Merge fields (county, phone, etc.) | Core fields or custom fields |
 
 ### By 12/28: cut over
 
-11. **First real email from Action Network**, ideally a short note that we've moved, so people know the new sender.
-12. **Freeze Mailchimp.** No more sends. Keep the account (free tier, if possible) for a few months as a fallback and a record, then close it once Phase 2a is done.
-13. **Write down what we did**, including counts, settings and logins (in a password manager, not in a doc).
+- [ ] **First real email from Action Network**, ideally a short note that we've moved, so people know the new sender. Send only after the domain is verified, then check the Deliverability Center.
+- [ ] **Freeze Mailchimp.** No more sends. Keep the account for a few months as a fallback and a record, then close it after Phase 2a.
+- [ ] **Write down what we did**: counts and settings here, logins in a password manager.
+- [ ] Announce the move to the list.
+- [ ] Put an Action Network signup form on the website, and check new signups get the welcome email.
 
 ## Phase 2a: prove it works (to 1/25)
 
-- Announce the move to the list.
-- Put an Action Network signup form on the website, and check new signups get the welcome email.
-- Pick a send rhythm, such as twice a month, and compare opens and clicks with the Mailchimp baseline.
+- Pick a send rhythm, such as twice a month.
 - Watch bounces and spam complaints in the first few sends.
 - Run one simple action, such as a survey.
 - Set up basic tags.
@@ -96,13 +101,33 @@ The limits from the notes still apply. The tool is only as good as our plan and 
 
 ## Open questions
 
-- Who owns the account and who can send?
-- How big is the current subscribed list, and how often do we send? (This sets the monthly cost.)
-- Do any locals or candidates need their own groups? If so, compare the Network plan ($125/month).
-- Does MGP's domain registrar give someone access to add the SPF and DKIM records?
-- When is the summer assembly, and what should it do for the list?
-- What is the first action to run?
+- [ ] Who owns the account, and who can send?
+- [ ] How big is the subscribed list, and how often do we send? This sets the monthly cost.
+- [ ] Do any locals or candidates need their own groups? If so, compare the Network plan ($125 a month).
+- [ ] Who can add SPF and DKIM records at MGP's domain registrar?
+- [ ] When is the summer assembly, and what should it do for the list?
+- [ ] What is the first action to run?
 
-## Background
+## Background: original notes and decisions so far
 
-Built from Andy's original notes (notes/mgp-email-setup-notes.md) and the MGP Action Network Roadmap whiteboard (12/6): https://claude.ai/artifact/GKLcguo2FSKDPiQrqbyyp6
+This plan grew out of Andy's setup notes. The notes list what Action Network offers: customizable email templates; actions (petitions, surveys, events, forms); and people management (lists, tags, action-based queries).
+
+**Benefits for MGP:** easily capture and manage signups; actions that get people engaged; collaborative actions with candidates, local parties and the wider ecosystem; room to expand into fundraising and texting.
+
+**Opportunities:** grow the email list, develop an email program, develop an actions program, collaborate.
+
+**Limits:** only as good as our ability to manage it, only as good as our plan, the tool is cumbersome, and it does not account for data loss.
+
+Decisions made on 12/13:
+
+- The plan lives in this doc for comments, with a copy in the Andy-Core repo.
+- Phase 1 is split into weekly steps ending with a cutover by 12/28.
+- Unsubscribed and bounced Mailchimp contacts are imported as unsubscribed, so they are never emailed again.
+
+The phase steps also draw on the [MGP Action Network Roadmap](https://claude.ai/artifact/GKLcguo2FSKDPiQrqbyyp6) whiteboard (12/6), which has the same phases drawn on a timeline.
+
+## Sources
+
+- [Action Network plans and pricing](https://actionnetwork.org/get-started/)
+- [Uploading a list of activists](https://help.actionnetwork.org/hc/en-us/articles/203112949-How-can-I-access-uploads-to-upload-a-list-of-activists)
+- [Unsubscribing activists via upload](https://help.actionnetwork.org/hc/en-us/articles/203113019-Unsubscribing-resubscribing-and-deleting-activists-via-upload)
