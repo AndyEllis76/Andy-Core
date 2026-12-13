@@ -23,6 +23,7 @@ Each phase has a deadline and a clear test for when it's done.
 | 2a. Prove it works | Sun 1/25 | Regular sends work, signups flow in | Opens and clicks match or beat Mailchimp; website signups land in Action Network |
 | 2b. Build the habit | End of March | A steady rhythm the team can keep up | Send schedule kept for 8 weeks; a survey, a letter campaign and events run |
 | 2c. Expand | Summer assembly | Grow the list, bring others in | Locals and candidates using shared actions; decision made on fundraising and texting |
+| 3. Scale up | Starts at the summer assembly | Add what the assembly chooses | Chosen tools (fundraising, texting or local groups) running with an owner |
 
 ## Phase 1: mechanical move (by 12/28)
 
@@ -114,6 +115,17 @@ The account request goes in first, because activation can take up to two busines
 - Decide whether to add fundraising or texting, with costs.
 
 **Handbook adds:** onboarding locals and candidates, fundraising and texting if adopted, and handing over roles.
+
+## Phase 3: scale up (from the summer assembly)
+
+Phase 3 starts at the summer assembly, which has no date yet. The assembly chooses which of these to take on, based on what Phase 2 shows. Phase 2 work keeps running alongside.
+
+- **Fundraising:** choose how donations are processed, set up a donation page, and start with one small ask tied to a campaign. The treasurer signs off on reporting.
+- **Texting:** find out the cost and setup for texting in Action Network, collect mobile opt-ins on forms first, and use texts for event reminders and urgent letters.
+- **Local party groups:** only if locals outgrow tags and shared forms. Compare the Network plan ($125 a month) and train a sender in each local.
+- **Candidates and allies:** shared and co-sponsored actions with Green candidates and allied groups, so their supporters opt in themselves.
+
+Open for Phase 3: who would own fundraising and texting, what texting would cost each month, and whether the phase has an end date.
 
 ## Open questions
 
