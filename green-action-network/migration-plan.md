@@ -103,6 +103,13 @@ The account request goes in first, because activation can take up to two busines
 - Aim the assembly at a goal, such as RSVPs, signups or volunteers.
 - Grow the list through events, tabling and shared actions.
 - Bring in more local parties and candidates, for example locals running letter campaigns to their county councils with custom targets.
+- Grow the list from other lists MGP has permission to use, such as event sign-in sheets, allied groups or candidates. This waits for 2c so it doesn't blur the deliverability baseline set in 2a.
+    - Upload only people who agreed to hear from MGP, or agreed to have their details shared with MGP. Never a purchased list or the voter file.
+    - Keep a permission log for each list: source, date, who granted it and what people agreed to. Action Network asks where an uploaded list came from.
+    - Skip addresses older than about three years. Tag each upload by source.
+    - Send each new group a welcome email that says why they're getting it, and unsubscribe people who never open or click.
+    - Where a partner won't share a list, run a co-sponsored action instead, so their supporters opt in themselves.
+    - Details, the permission log template and the welcome email draft are in [list-import-guide.md](list-import-guide.md).
 - Review what worked.
 - Decide whether to add fundraising or texting, with costs.
 
@@ -115,7 +122,8 @@ The account request goes in first, because activation can take up to two busines
 - [ ] Do any locals or candidates need their own groups? If so, compare the Network plan ($125 a month).
 - [ ] Who can add SPF and DKIM records at MGP's domain registrar?
 - [ ] When is the summer assembly, and what should it do for the list?
-- [ ] What is the first action to run?
+- [x] What is the first action to run?
+- [ ] Which outside lists could MGP use, and does each have clear permission? For a candidate committee's list, Maryland counts a free list as an in-kind contribution (COMAR 33.13.19.03), so both treasurers agree on value and reporting first. See [list-import-guide.md](list-import-guide.md).
 
 ## Background: original notes and decisions so far
 
