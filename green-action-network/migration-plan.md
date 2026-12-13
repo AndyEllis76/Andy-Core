@@ -109,6 +109,7 @@ The account request goes in first, because activation can take up to two busines
     - Skip addresses older than about three years. Tag each upload by source.
     - Send each new group a welcome email that says why they're getting it, and unsubscribe people who never open or click.
     - Where a partner won't share a list, run a co-sponsored action instead, so their supporters opt in themselves.
+    - Details, the permission log template and the welcome email draft are in [list-import-guide.md](list-import-guide.md).
 - Review what worked.
 - Decide whether to add fundraising or texting, with costs.
 
@@ -122,7 +123,7 @@ The account request goes in first, because activation can take up to two busines
 - [ ] Who can add SPF and DKIM records at MGP's domain registrar?
 - [ ] When is the summer assembly, and what should it do for the list?
 - [x] What is the first action to run?
-- [ ] Which outside lists could MGP use, and does each have clear permission? For a candidate committee's list, check with its treasurer whether sharing counts as a campaign contribution.
+- [ ] Which outside lists could MGP use, and does each have clear permission? For a candidate committee's list, Maryland counts a free list as an in-kind contribution (COMAR 33.13.19.03), so both treasurers agree on value and reporting first. See [list-import-guide.md](list-import-guide.md).
 
 ## Background: original notes and decisions so far
 
