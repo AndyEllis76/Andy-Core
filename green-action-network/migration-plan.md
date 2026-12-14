@@ -144,10 +144,16 @@ Phase 3 starts at the summer assembly, which has no date yet. It adds two new wo
 - **Text only people who ticked the texting box.** Every text says how to stop, and STOP replies are honored right away.
 - **Use texts for** event reminders and urgent letter-campaign pushes, with a monthly cap. Donation asks by text stay rare.
 
-### Other options
+### Phase 2 workstreams that carry on
 
-- Candidates and allies stay within the Phase 2 partners work, through shared and co-sponsored actions so their supporters opt in themselves.
-- Separate groups for locals (the Network plan, $125 a month) stays an open question until three or more locals are sending on their own.
+The six Phase 2 workstreams keep running beside fundraising and texting:
+
+- **Email program:** keep the email rhythm, calendar and checklist, and fit donation asks into the send calendar.
+- **Actions and advocacy:** a repeatable letter-campaign playbook for future legislative sessions.
+- **Events:** RSVP events continue, with reminders sent by text to people who opted in.
+- **Partners and growth:** candidates and allies, through shared and co-sponsored actions so their supporters opt in themselves.
+- **List and data:** keep mobile opt-ins and donor records clean. Separate groups for locals (the Network plan, $125 a month) stays an open question until three or more locals are sending on their own.
+- **Governance and documentation:** fundraising and texting policies, consent and compliance, and the handbook sections for the new tools.
 
 **Handbook adds:** fundraising (donation page rules, treasurer export) and texting (consent, STOP replies, quiet hours, monthly cap).
 
