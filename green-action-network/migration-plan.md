@@ -22,8 +22,8 @@ Each phase has a deadline and a clear test for when it's done.
 | 1. Mechanical move | Sun 12/28 | Everything in Mailchimp is in Action Network, nothing lost | First real email goes out from Action Network |
 | 2a. Prove it works | Sun 1/25 | Regular sends work, signups flow in | Opens and clicks match or beat Mailchimp; website signups land in Action Network |
 | 2b. Build the habit | End of March | A steady rhythm the team can keep up | Send schedule kept for 8 weeks; a survey, a letter campaign and events run |
-| 2c. Expand | Summer assembly | Grow the list, bring others in | Locals and candidates using shared actions; decision made on fundraising and texting |
-| 3. Scale up | Starts at the summer assembly | Add what the assembly chooses | Chosen tools (fundraising, texting or local groups) running with an owner |
+| 2c. Expand | Summer assembly | Grow the list, bring others in | Locals and candidates using shared actions; fundraising and texting ready to launch |
+| 3. Scale up | Starts at the summer assembly | Add fundraising and texting as new workstreams | Donation page live and first texts sent to people who opted in |
 
 ## Phase 1: mechanical move (by 12/28)
 
@@ -46,6 +46,7 @@ The account request goes in first, because activation can take up to two busines
   - Admin permissions: Advanced Upload for whoever does the import, and only what each role needs for everyone else. Require 2-factor authentication for all admins in Settings
   - An email template that matches current MGP branding
   - Group settings: turn on automatic merging when an activist changes email, and add a line about how MGP uses the data, linking its privacy policy, to signup forms
+  - Mobile from the start: every signup form asks for an optional mobile number, with a separate, unchecked box to agree to texts from MGP. Texting itself starts in Phase 3, but collecting consent now means there is someone to text by then
 
 ### Week of 12/21: map, import, test
 
@@ -53,7 +54,7 @@ The account request goes in first, because activation can take up to two busines
 - [ ] **Prepare the CSV.** One unique email per row; split first and last name; spell states out in full (Maryland, not MD); use two-letter country codes (US). Decide whether to leave out contacts with no opens in the last 12 months, since Action Network advises not mailing long-inactive people.
 - [ ] **Import.** Upload subscribed contacts first, adding tags during upload. Then upload unsubscribed and cleaned contacts as unsubscribes. Name each upload clearly, since the name shows in every record's history. Leave the "BE CAREFUL" boxes unticked unless you mean them, so nobody who opted out is resubscribed. Only people who opted in may be uploaded, and we should be able to show how each Mailchimp segment opted in.
 - [ ] **Check the counts.** The subscribed count should match Mailchimp, give or take duplicates. Spot-check 10 records for tags and fields, and write the numbers down.
-- [ ] **Replace signup points.** Swap Mailchimp forms on the website, social bios and link pages for an Action Network form. Test a signup end to end.
+- [ ] **Replace signup points.** Swap Mailchimp forms on the website, social bios and link pages for an Action Network form with the mobile number and texting consent box. Test a signup end to end.
 - [ ] **Rebuild the welcome email** as an Action Network ladder, set up after the import so existing subscribers don't get it.
 - [ ] **Test send** to the team, on several email apps and phones. Check links, unsubscribe and footer.
 
@@ -64,6 +65,7 @@ The account request goes in first, because activation can take up to two busines
 | Cleaned (bounced) contacts | Upload as unsubscribed, or leave out |
 | Each tag or group | An Action Network tag, kept or renamed; drop ones nobody uses |
 | Merge fields (county, phone, etc.) | Core fields or custom fields |
+| Phone numbers | Import into the mobile field, but not as agreeing to texts: a number given to Mailchimp is not consent to be texted |
 
 ### By 12/28: cut over
 
@@ -81,6 +83,7 @@ The account request goes in first, because activation can take up to two busines
 - Run a short member survey as the first action: three to five questions, with topics open to suggestions from the membership committee. One question could ask which 2027 session issues members would write about.
 - Set up basic tags.
 - Start a monthly backup export.
+- Make sure the survey and every new action form carry the mobile number and texting consent box.
 
 **Handbook adds:** send rhythm, running a simple action, and basic tags.
 
@@ -93,7 +96,7 @@ The account request goes in first, because activation can take up to two busines
 - Do one joint action with a candidate or local party.
 - Keep to the send rhythm, with a short monthly calendar and a named writer and sender for each send.
 - Use a reusable template and a checklist for each send.
-- Track a few numbers: list growth and action signups.
+- Track a few numbers: list growth, action signups and mobile opt-ins.
 - Train a second person, so the program doesn't depend on one volunteer.
 - Review what is working.
 
@@ -112,20 +115,43 @@ The account request goes in first, because activation can take up to two busines
     - Where a partner won't share a list, run a co-sponsored action instead, so their supporters opt in themselves.
     - Details, the permission log template and the welcome email draft are in [list-import-guide.md](list-import-guide.md).
 - Review what worked.
-- Decide whether to add fundraising or texting, with costs.
+- Get fundraising and texting ready to launch at the assembly:
+    - The treasurer confirms which committee receives donations and how they are reported.
+    - Open a Stripe account in MGP's name and connect it to Action Network, since donation pages now run on Stripe.
+    - Price texting from the opt-in count, and start verifying a toll-free number.
+    - Draft the fundraising and texting policies for the handbook.
 
-**Handbook adds:** onboarding locals and candidates, fundraising and texting if adopted, and handing over roles.
+**Handbook adds:** onboarding locals and candidates, draft fundraising and texting policies, and handing over roles.
 
 ## Phase 3: scale up (from the summer assembly)
 
-Phase 3 starts at the summer assembly, which has no date yet. The assembly chooses which of these to take on, based on what Phase 2 shows. Phase 2 work keeps running alongside.
+Phase 3 starts at the summer assembly, which has no date yet. It adds two new workstreams, fundraising and texting, alongside the Phase 2 work, which keeps running.
 
-- **Fundraising:** choose how donations are processed, set up a donation page, and start with one small ask tied to a campaign. The treasurer signs off on reporting.
-- **Texting:** find out the cost and setup for texting in Action Network, collect mobile opt-ins on forms first, and use texts for event reminders and urgent letters.
-- **Local party groups:** only if locals outgrow tags and shared forms. Compare the Network plan ($125 a month) and train a sender in each local.
-- **Candidates and allies:** shared and co-sponsored actions with Green candidates and allied groups, so their supporters opt in themselves.
+### Fundraising
 
-Open for Phase 3: who would own fundraising and texting, what texting would cost each month, and whether the phase has an end date.
+- **Donation page that follows Maryland law** ([State Board summary guide, chapter 8](https://elections.maryland.gov/campaign_finance/summaryguide/Summary_Guide_Chapter_8.pdf)):
+    - Collect name and address on every gift, since anonymous gifts are not allowed.
+    - Ask for employer and occupation, which are needed once a donor's gifts reach $500.
+    - Monthly giving needs an unchecked opt-in box. Its receipt says how often, for how long, and how to cancel, and cancellations happen right away.
+    - Gifts of $51 or more need a receipt. Action Network's thank-you email can serve as one.
+- **First ask:** one small ask tied to a campaign or the assembly.
+- **Then a monthly donor program** of small recurring gifts.
+- **Treasurer export:** send donation records to the treasurer every month for reports.
+
+### Texting
+
+- **Turn it on** once a few hundred people have opted in (the exact number is still to set). On the Movement plan it costs at least $50 a month for the first 5,000 texts, plus carrier fees, so the monthly bill goes from about $15 to $65 or more ([pricing](https://actionnetwork.org/get-started-mobile)).
+- **Text only people who ticked the texting box.** Every text says how to stop, and STOP replies are honored right away.
+- **Use texts for** event reminders and urgent letter-campaign pushes, with a monthly cap. Donation asks by text stay rare.
+
+### Other options
+
+- Candidates and allies stay within the Phase 2 partners work, through shared and co-sponsored actions so their supporters opt in themselves.
+- Separate groups for locals (the Network plan, $125 a month) stays an open question until three or more locals are sending on their own.
+
+**Handbook adds:** fundraising (donation page rules, treasurer export) and texting (consent, STOP replies, quiet hours, monthly cap).
+
+Open for Phase 3: how many opt-ins before texting starts, and whether the phase has an end date, such as the end of 2027.
 
 ## Open questions
 
@@ -134,6 +160,7 @@ Open for Phase 3: who would own fundraising and texting, what texting would cost
 - [ ] Do any locals or candidates need their own groups? If so, compare the Network plan ($125 a month).
 - [ ] Who can add SPF and DKIM records at MGP's domain registrar?
 - [ ] When is the summer assembly, and what should it do for the list?
+- [ ] Does MGP also have a federal committee? If so, federal rules apply to money raised for it as well as Maryland's.
 - [x] What is the first action to run?
 - [ ] Which outside lists could MGP use, and does each have clear permission? For a candidate committee's list, Maryland counts a free list as an in-kind contribution (COMAR 33.13.19.03), so both treasurers agree on value and reporting first. See [list-import-guide.md](list-import-guide.md).
 
